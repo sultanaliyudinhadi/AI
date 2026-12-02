@@ -1,0 +1,83 @@
+.login {
+  background-image: url('/baru.png');
+  background-size: cover;
+  background-position: center;
+
+  width: 100%;
+  min-height: 100vh;
+}
+
+.login-form {
+  position: absolute;
+  background-color: white;
+  width: 500px;
+  min-height: 540px;
+  padding: 15px;
+  border-radius: 20px;
+  box-sizing: border-box;
+
+  right: 5%;
+  top: 20%;
+}
+
+h1 {
+  text-align: center;
+}
+
+p {
+  text-align: center;
+}
+
+.textai {
+  text-align: center;
+  font-size: 25px;
+  color: #6028ed;
+  margin-bottom: 12px;
+}
+
+.ai{
+  font-size: 30px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  margin: 8px 0;
+  border-radius: 6px;
+  box-sizing: border-box;
+  outline: none;
+}
+
+button {
+  width: 100%;
+  background-color: dodgerblue;
+  color: white;
+  padding: 14px;
+  margin: 8px 0;
+  border-radius: 10px;
+}
+
+.text {
+  font-size: 20px;
+  position: absolute;
+  top: 70%;
+  left: 8%;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: #dedafa;
+}
+
+.divider span {
+  color: #7770b5;
+}

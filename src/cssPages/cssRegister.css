@@ -1,0 +1,30 @@
+.register{
+  background-image: url('/baru.png');
+   background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+}
+
+.form{
+  position: absolute;
+  background-color: white;
+  width: 500px;
+  height: 570px;
+  padding: 15px;
+  border-radius: 20px;
+  box-sizing: border-box;
+
+  right: 8%;
+  top: 20%;
+}
+
+.text{
+  position: absolute;
+  left: 8%;
+  font-size: 24px;
+}
+
+h2{
+  text-align: center;
+}
+
