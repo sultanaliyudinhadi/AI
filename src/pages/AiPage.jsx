@@ -15,7 +15,7 @@ export default function AiPage() {
       const token = localStorage.getItem("access_token")
       const { data } = await axios({
         method: "POST",
-        url: "http://localhost:3000/ai",
+        url: "https://ai-server-phi.vercel.app/ai",
         headers: {
           Authorization: token
         },

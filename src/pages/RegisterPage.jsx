@@ -14,7 +14,7 @@ export default function Register() {
   const handleRegister = async (e) => {
     try {
       e.preventDefault();
-      const resp = await fetch("http://localhost:3000/register", {
+      const resp = await fetch("https://ai-server-phi.vercel.app/register", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

@@ -13,7 +13,7 @@ export default function loginPage() {
     try {
       e.preventDefault()
 
-      const resp = await fetch("http://localhost:3000/login", {
+      const resp = await fetch("https://ai-server-phi.vercel.app/login", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
